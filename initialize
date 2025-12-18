@@ -1,0 +1,10 @@
+public void initialize() {
+    // Inicializar simpsonService con una nueva instancia de SimpsonService
+    simpsonService = new SimpsonService();
+    // Inicializar currentCharactersList como una nueva ArrayList<>()
+    currentCharactersList = new ArrayList<>();
+    // Llamar al método setupFlowPaneLayout() para configurar el layout
+    setupFlowPaneLayout();
+    // Llamar al método loadInitialCharacters() para cargar los personajes iniciales
+    loadInitialCharacters();
+}
